@@ -1,0 +1,32 @@
+{
+  "model_name": "SuperKart Product-Store Sales Regressor",
+  "target": "Product_Store_Sales_Total",
+  "numeric_features": [
+    "Product_Weight",
+    "Product_Allocated_Area",
+    "Product_MRP",
+    "Store_Establishment_Year"
+  ],
+  "categorical_features": [
+    "Product_Sugar_Content",
+    "Product_Type",
+    "Store_Id",
+    "Store_Size",
+    "Store_Location_City_Type",
+    "Store_Type",
+    "Product_Category_Prefix"
+  ],
+  "best_params": {
+    "model__colsample_bytree": 0.8,
+    "model__learning_rate": 0.08,
+    "model__max_depth": 5,
+    "model__n_estimators": 150,
+    "model__subsample": 0.8
+  },
+  "test_metrics": {
+    "MAE": 123.73604874414511,
+    "RMSE": 290.478516342323,
+    "R2": 0.9260505785102813
+  },
+  "scope_note": "Cross-sectional product-store sales prediction; no time-series date field is present."
+}
